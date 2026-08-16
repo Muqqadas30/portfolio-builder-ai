@@ -95,5 +95,4 @@ The agent was tested on 10 different project descriptions spanning computer visi
 
 ## Author
 
-Muqqadas — BS Software Engineering, Superior University Lahore
-AI Internship, AIRI Team, PITB
+Muqqadas — BS Software Engineering
